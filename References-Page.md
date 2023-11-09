@@ -1,1 +1,1 @@
-add refereneces
+[Visual Studio Code Django Tutorial](https://code.visualstudio.com/docs/python/tutorial-django)
