@@ -1,3 +1,3 @@
-[Visual Studio Code Django Tutorial](https://code.visualstudio.com/docs/python/tutorial-django)
+1. [Visual Studio Code Django Tutorial](https://code.visualstudio.com/docs/python/tutorial-django)
 
-[W3 Schools Django Tutorial](https://www.w3schools.com/django/index.php)
+2. [W3 Schools Django Tutorial](https://www.w3schools.com/django/index.php)
