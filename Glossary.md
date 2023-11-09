@@ -1,1 +1,15 @@
-TBA
+-**Application Programming Interface (API)**: Software that allows two or more computer programs to communicate.  
+-**Amazon Web Services (AWS)**: Service that provides on-demand cloud computing and APIs to individuals and organizations.  
+-**Cascading Style Sheet (CSS)**: Language used to describe how elements are displayed on a screen.  
+-**Comma Separated Value (CSV)**: A text file format that uses commas to separate values.  
+-**Discord**:  A Voice over Internet Protocol (VoIP) and instant messaging social media platform that allows the users to communicate with voice calls, text messages, and sharing files.  
+-**Django**: Python framework for secure and maintainable websites.  
+-**Github**:  An online software development platform that is used for storing, tracking, and collaborating on software projects.  
+-**HyperText Markup Language (HTML)**: Designed for creating web pages.  
+-**Integrated Development Environment (IDE)**: Software application used for software development.  
+-**JavaScript**: A scripting language for creating dynamic web page content.  
+-**Natural Language Processing (NLP)**: Machine learning used to interpret human language.  
+-**PostgreSQL**: A relational database management system.  
+-**Python**: A programming language used to create a variety of different programs.  
+-**SQLite**: The default database support that is preinstalled with a Django webapp.  
+-**Task**: Catch all term for things that need to be completed by the user  
