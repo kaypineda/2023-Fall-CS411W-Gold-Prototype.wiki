@@ -2,7 +2,7 @@
 
 things that the user will interact with and how to use them such as:
 
-log in
+# Log In
 
 user settings
 
