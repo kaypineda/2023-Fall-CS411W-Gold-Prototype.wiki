@@ -10,7 +10,7 @@ things that the user will interact with and how to use them such as:
 
 # Adding to the Calendar
 
-## import/export
+## Import and Export
 
 ## adding tasks
 
