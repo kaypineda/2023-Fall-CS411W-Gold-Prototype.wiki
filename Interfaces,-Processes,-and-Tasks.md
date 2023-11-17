@@ -2,12 +2,17 @@
 
 things that the user will interact with and how to use them such as:
 
-# Log In
+# User Account 
 
-user settings
+## Log In
 
-import/export
+## User settings
 
-adding tasks
+# Adding to the Calendar
 
+## import/export
+
+## adding tasks
+
+# Prioritizing
 prioritize batch/single
