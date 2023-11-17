@@ -9,3 +9,10 @@
 
 4. [Django Project](https://docs.djangoproject.com/en/4.2/)
      - General Django project document resources
+
+5. [GitHub-Full Calendar Build using Django](https://github.com/huiwenhw/django-calendar)
+     - Django Calendar Tutorial
+
+6. [Django - Building a simple calendar](https://alexpnt.github.io/2017/07/15/django-calendar/)
+     - Getting started with Django - Building a simple calendar
+
