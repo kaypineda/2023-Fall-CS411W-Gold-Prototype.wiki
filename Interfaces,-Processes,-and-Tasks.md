@@ -1,8 +1,15 @@
-**Authors:** K.Pineda
+**Authors:** K.Pineda, Jacinda Rosario
 
 things that the user will interact with and how to use them such as:
 
 # User Account 
+
+## User Account Creation
+To create a Schedule Puzzle user account, the user must press “Create Account.” <br>
+**[insert photo of login page with “create account” circled here]** <br>
+The user will be navigated to a new page and will be prompted to enter their Email address and a password. <br>
+**[insert photo of the account creation page here]** <br>
+After filling in the required fields, the user can press “Sign Up” and their account will be created. 
 
 ## Log In
 
