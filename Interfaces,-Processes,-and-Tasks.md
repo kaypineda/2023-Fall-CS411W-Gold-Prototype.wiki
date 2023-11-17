@@ -1,4 +1,4 @@
-**Authors:** everyone
+**Authors:** K.Pineda
 
 things that the user will interact with and how to use them such as:
 
