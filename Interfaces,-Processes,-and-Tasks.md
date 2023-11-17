@@ -11,7 +11,7 @@ The user will be navigated to a new page and will be prompted to enter their Ema
 **[insert photo of the account creation page here]** <br>
 After filling in the required fields, the user can press “Sign Up” and their account will be created. 
 
-## Login
+## User Login
 To log into a Schedule Puzzle user account, the user must fill in their Email address and password and press “Login”. <br> 
 **[insert photo of login page here]** <br>
 Upon logging in, the user will be directed to their calendar. <br>
