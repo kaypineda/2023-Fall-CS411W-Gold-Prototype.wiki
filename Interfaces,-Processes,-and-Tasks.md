@@ -1,4 +1,4 @@
-**Authors:** K.Pineda, Jacinda Rosario
+**Authors:** Kayla Pineda, Jacinda Rosario
 
 things that the user will interact with and how to use them such as:
 
