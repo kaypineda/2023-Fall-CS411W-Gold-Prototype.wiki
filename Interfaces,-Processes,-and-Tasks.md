@@ -14,7 +14,9 @@ The user will be navigated to a new page and will be prompted to enter their Ema
 After filling in the required fields, the user can press “Sign Up” and their account will be created. 
 
 ## User Login
-To log into a Schedule Puzzle user account, the user must fill in their Email address and password and press “Login”. <br> 
+To log into a Schedule Puzzle user account, the user must fill in their Email address and password and press “Login”. <br>
+<img width="920" alt="image" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/dbce7606-5152-4fc6-bc29-f2a7b343063c">
+ 
 **[insert photo of login page here]** <br>
 Upon logging in, the user will be directed to their calendar. <br>
 **[insert photo of calendar upon logging in here]** <br>
