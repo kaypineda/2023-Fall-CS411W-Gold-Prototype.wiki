@@ -6,6 +6,8 @@ things that the user will interact with and how to use them such as:
 
 ## User Account Creation
 To create a Schedule Puzzle user account, the user must press “Create Account.” <br>
+<img width="611" alt="Screenshot 2023-11-20 155123" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/97ddb294-2356-4050-adbe-ed9818af91b7">
+
 **[insert photo of login page with “create account” circled here]** <br>
 The user will be navigated to a new page and will be prompted to enter their Email address and a password. <br>
 **[insert photo of the account creation page here]** <br>
