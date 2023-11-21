@@ -1,4 +1,4 @@
-**Authors:** Kayla Pineda, Jacinda Rosario
+**Authors:** Kayla Pineda, Jacinda Rosario, Kofi Amoah, Ashley Carter, Ryan Tran
 
 things that the user will interact with and how to use them such as:
 
