@@ -32,6 +32,8 @@ Upon logging in, the user will be directed to their calendar. <br>
 ## Import and Export
 To export the calendar, the user presses the Export button and selects an option of either .ics or .csv 
 
+To import a calendar the user presses the Import button and selects whether the user wants to import a .ics or .csv file to Schedule Puzzle.
+
 ## Adding Task
 To add a task the user presses the “Add Task” button in the top right. A new screen will appear where the user inputs the task’s data.
 
