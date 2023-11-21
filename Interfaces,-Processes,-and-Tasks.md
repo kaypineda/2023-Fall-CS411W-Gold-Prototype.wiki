@@ -1,6 +1,6 @@
 **Authors:** Kayla Pineda, Jacinda Rosario, Kofi Amoah, Ashley Carter, Ryan Tran
 
-things that the user will interact with and how to use them such as:
+Things that the user will interact with and how to use them such as:
 
 # User Account 
 
