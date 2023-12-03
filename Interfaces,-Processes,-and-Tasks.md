@@ -18,7 +18,8 @@ After filling in the required fields, the user can press “Sign Up” and their
 
 ## User Login
 To log into a Schedule Puzzle user account, the user must fill in their Email address and password and press “Login”. <br>
-<img width="915" alt="image" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/dbae1e01-f58b-4e52-9057-8b704a9468fc">
+<img width="903" alt="image" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/71935fae-2fb0-487c-890d-493b0abafdd0">
+
 
  
 
