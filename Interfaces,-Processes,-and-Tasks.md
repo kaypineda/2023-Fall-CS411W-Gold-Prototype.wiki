@@ -11,7 +11,7 @@ To create a Schedule Puzzle user account, the user must press “Create Account.
 
 
 The user will be navigated to a new page and will be prompted to enter their Email address and a password. <br>
-<img width="920" alt="image" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/d2983750-3627-4337-b4f6-7af952badadc">
+<img width="917" alt="image" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/1ca640fb-8a2d-4fce-ae98-2fb387e4cb78">
 
 
 After filling in the required fields, the user can press “Sign Up” and their account will be created. 
