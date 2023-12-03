@@ -6,7 +6,7 @@ Things that the user will interact with and how to use them such as:
 
 ## User Account Creation
 To create a Schedule Puzzle user account, the user must press “Create Account.” <br>
-<img width="915" alt="image" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/32d5e8a4-c179-4615-a341-7140acb17510">
+<img width="911" alt="image" src="https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/assets/112496906/c05409f1-ba40-4544-81db-4fea756b3687">
 
 
 
