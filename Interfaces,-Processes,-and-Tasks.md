@@ -26,10 +26,10 @@ Upon logging in, the user will be directed to their calendar. <br>
 # Adding to the Calendar
 
 ## Import and Export
-To export the calendar, the user presses the Export button and selects an option of either .ics or .csv 
-
 To import a calendar the user presses the Import button and selects whether the user wants to import a .ics or .csv file to Schedule Puzzle.
-![Import](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/e144736fd2ac5449400bdb3757f27dc115d74240/wiki-images/import.png)
+![Import](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/e144736fd2ac5449400bdb3757f27dc115d74240/wiki-images/import.png)<br><br>
+To export the calendar, the user presses the Export button and selects an option of either .ics or .csv 
+![Export](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/cbef433582cf78c4d2af72053cd241533113dec0/wiki-images/export.png)
 
 ## Adding Task
 To add a task the user presses the “Add Task” button in the To-do List box. A new screen will appear where the user inputs the task’s data.
