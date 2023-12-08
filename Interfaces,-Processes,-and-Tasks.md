@@ -16,12 +16,9 @@ After filling in the required fields, the user can press “Sign Up” and their
 To log into a Schedule Puzzle user account, the user must fill in their Email address and password and press “Login”. <br>
 ![Login Page](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/Login.png)
 
- 
 
 Upon logging in, the user will be directed to their calendar. <br>
 **[insert photo of calendar upon logging in here]** <br>
-
-## User settings
 
 # Adding to the Calendar
 
@@ -32,19 +29,19 @@ To export the calendar, the user presses the Export button and selects an option
 ![Export](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/cbef433582cf78c4d2af72053cd241533113dec0/wiki-images/export.png)
 
 ## Adding Task
-To add a task the user presses the “Add Task” button in the To-do List box. A new screen will appear where the user inputs the task’s data.
-![Add1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/add1.PNG)
-![Add2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/add2.PNG)
+To add a task the user presses the “Add Task” button in the To-do List box. A new screen will appear where the user inputs the task’s data. <br>
+![Add1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/add1.PNG) <br>
+![Add2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/add2.PNG) <br>
 
 ## Modifying Task
-To modify a task, the user must click on the task in the calendar.
-![Modify1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/modify1.PNG)
-![Modify2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/modify2.PNG)
+To modify a task, the user must click on the task in the calendar. <br>
+![Modify1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/modify1.PNG) <br>
+![Modify2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/modify2.PNG) <br>
 
 ## Deleting Task
-To delete a task, the user presses the delete button. The user will be prompted to confirm if they want to delete the selected task. After confirming the selection, the task is deleted.
-![Delete1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/delete1.PNG)
-![Delete2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/delete2.PNG)
+To delete a task, the user presses the delete button. The user will be prompted to confirm if they want to delete the selected task. After confirming the selection, the task is deleted. <br>
+![Delete1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/delete1.PNG) <br>
+![Delete2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/delete2.PNG) <br>
 
 
 # Prioritizing
