@@ -13,7 +13,5 @@ Schedule Puzzle features include but are not limited to:
 
 ## Table of Contents
 1. [Glossary](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/wiki/Glossary)
-2. [Interface](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/wiki/Interface)
-3. [Process](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/wiki/Processes)
+2. [Interface, Processes, and Tasks](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/wiki/Interfaces,-Processes,-and-Tasks)
 4. [Reference Page](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/wiki/References-Page)
-5. [Tasks](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/wiki/Task)
