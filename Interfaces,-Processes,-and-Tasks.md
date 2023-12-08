@@ -1,8 +1,6 @@
 **Authors:** Kayla Pineda, Jacinda Rosario, Kofi Amoah, Ashley Carter, Ryan Tran, Pablo Castaneda, 
 Xavier Jordan, Jake Austin
 
-Things that the user will interact with and how to use them such as:
-
 # User Account 
 
 ## User Account Creation
