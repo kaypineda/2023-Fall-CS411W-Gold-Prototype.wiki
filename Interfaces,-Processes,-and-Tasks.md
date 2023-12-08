@@ -23,9 +23,9 @@ Upon logging in, the user will be directed to their calendar. <br>
 # Adding to the Calendar
 
 ## Import and Export
-To import a calendar the user selects the Browse button on either the CSV line or the ICS line. Once the file is added, the user selects the Import button to add their .csv or .ics file to Schedule Puzzle.<br>
-![Import](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/e144736fd2ac5449400bdb3757f27dc115d74240/wiki-images/import.png)<br>
-To export the calendar, the user selects the Export button and selects an option of either .ics or .csv.<br> 
+To import a calendar the user presses the Import button and selects whether the user wants to import a .ics or .csv file to Schedule Puzzle.
+![Import](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/e144736fd2ac5449400bdb3757f27dc115d74240/wiki-images/import.png)<br><br>
+To export the calendar, the user presses the Export button and selects an option of either .ics or .csv 
 ![Export](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/cbef433582cf78c4d2af72053cd241533113dec0/wiki-images/export.png)
 
 ## Adding Task
@@ -45,4 +45,5 @@ To delete a task, the user presses the delete button. The user will be prompted 
 
 
 # Prioritizing
-prioritize batch/single
+When there is a priority conflict in the same day, it shows the user in the To-Do list.
+![Prioritizing](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/PriorityConflict.png
