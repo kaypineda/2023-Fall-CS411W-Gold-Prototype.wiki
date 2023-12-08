@@ -18,8 +18,7 @@ To log into a Schedule Puzzle user account, the user must fill in their Email ad
 
 
 Upon logging in, the user will be directed to their calendar. <br>
-**[insert photo of calendar upon logging in here]** <br>
-
+![Calendar](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/calendar.png) <br>
 # Adding to the Calendar
 
 ## Import and Export
