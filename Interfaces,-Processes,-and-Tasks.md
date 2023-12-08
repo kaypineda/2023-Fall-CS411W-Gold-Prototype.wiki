@@ -10,7 +10,7 @@ To create a Schedule Puzzle user account, the user must press “Create Account.
 
 
 The user will be navigated to a new page and will be prompted to enter their Email address and a password. <br>
-wiki-images/Account-signup.png
+<img src="wiki-images/Account-signup.png">
 
 After filling in the required fields, the user can press “Sign Up” and their account will be created. 
 
