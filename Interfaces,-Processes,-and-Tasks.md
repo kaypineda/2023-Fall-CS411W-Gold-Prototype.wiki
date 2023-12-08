@@ -45,5 +45,5 @@ To delete a task, the user presses the delete button. The user will be prompted 
 
 
 # Prioritizing
-When there is a priority conflict in the same day, it shows the user in the To-Do list.
-![Prioritizing](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/PriorityConflict.png
+When there is a priority conflict in the same day, it shows the user in the To-Do list. <br>
+![Prioritizing](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/PriorityConflict.png)
