@@ -30,14 +30,21 @@ To export the calendar, the user presses the Export button and selects an option
 
 To import a calendar the user presses the Import button and selects whether the user wants to import a .ics or .csv file to Schedule Puzzle.
 ![Import](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/e144736fd2ac5449400bdb3757f27dc115d74240/wiki-images/import.png)
+
 ## Adding Task
-To add a task the user presses the “Add Task” button in the top right. A new screen will appear where the user inputs the task’s data.
+To add a task the user presses the “Add Task” button in the To-do List box. A new screen will appear where the user inputs the task’s data.
+![Add1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/add1.PNG)
+![Add2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/add2.PNG)
 
 ## Modifying Task
 To modify a task, the user must click on the task in the calendar.
+![Modify1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/modify1.PNG)
+![Modify2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/modify2.PNG)
 
 ## Deleting Task
 To delete a task, the user presses the delete button. The user will be prompted to confirm if they want to delete the selected task. After confirming the selection, the task is deleted.
+![Delete1](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/delete1.PNG)
+![Delete2](https://github.com/kaypineda/2023-Fall-CS411W-Gold-Prototype/blob/main/wiki-images/delete2.PNG)
 
 
 # Prioritizing
